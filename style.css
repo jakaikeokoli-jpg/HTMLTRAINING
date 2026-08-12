@@ -1,0 +1,875 @@
+/* ========================================
+   TXRP ANNOUNCEMENTS
+======================================== */
+
+.announcements-page {
+
+    padding: 90px 0 110px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #080b10 0%,
+            #0b0f15 50%,
+            #080b10 100%
+        );
+
+    min-height: 600px;
+
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.announcements-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 30px;
+
+    margin-bottom: 45px;
+
+}
+
+
+.section-label {
+
+    margin: 0 0 8px;
+
+    color: #e58a2b;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+
+.announcements-header h2 {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+}
+
+
+.announcement-count {
+
+    padding: 9px 15px;
+
+    border:
+        1px solid rgba(229, 138, 43, 0.25);
+
+    border-radius: 999px;
+
+    background:
+        rgba(229, 138, 43, 0.08);
+
+    color: #e58a2b;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+/* ========================================
+   LIST
+======================================== */
+
+.announcement-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+
+}
+
+
+/* ========================================
+   CARD
+======================================== */
+
+.announcement-card {
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(21, 27, 36, 0.98),
+            rgba(12, 16, 22, 0.98)
+        );
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.announcement-card:hover {
+
+    transform:
+        translateY(-3px);
+
+    border-color:
+        rgba(229, 138, 43, 0.35);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* ========================================
+   TOP / AUTHOR
+======================================== */
+
+.announcement-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 20px 24px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.06);
+
+}
+
+
+.announcement-author {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.announcement-avatar {
+
+    width: 44px;
+
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    background: #151b24;
+
+}
+
+
+.fallback-avatar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 800;
+
+    background: #e58a2b;
+
+}
+
+
+.author-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.author-info strong {
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+}
+
+
+.author-info span {
+
+    color: #7f8997;
+
+    font-size: 12px;
+
+}
+
+
+.announcement-badge {
+
+    padding: 6px 10px;
+
+    border-radius: 6px;
+
+    background:
+        rgba(229, 138, 43, 0.1);
+
+    color: #e58a2b;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+}
+
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.announcement-content {
+
+    padding: 27px 24px 30px;
+
+}
+
+
+.announcement-content h2 {
+
+    margin: 0 0 16px;
+
+    color: #ffffff;
+
+    font-size: 26px;
+
+    line-height: 1.25;
+
+    font-weight: 800;
+
+}
+
+
+.announcement-text {
+
+    color: #b7c0cc;
+
+    font-size: 15px;
+
+    line-height: 1.75;
+
+    white-space: pre-wrap;
+
+    word-break: break-word;
+
+}
+
+
+/* ========================================
+   DISCORD EMBEDS
+======================================== */
+
+.announcement-embeds {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+}
+
+
+.discord-embed {
+
+    padding: 20px;
+
+    border-left:
+        4px solid #e58a2b;
+
+    border-radius: 8px;
+
+    background:
+        rgba(255, 255, 255, 0.035);
+
+}
+
+
+.discord-embed h3 {
+
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    line-height: 1.35;
+
+}
+
+
+.discord-embed p {
+
+    margin: 0 0 15px;
+
+    color: #b7c0cc;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+.discord-embed a {
+
+    color: #e58a2b;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+}
+
+
+.discord-embed a:hover {
+
+    color: #ffffff;
+
+}
+
+
+/* ========================================
+   ATTACHMENTS
+======================================== */
+
+.announcement-attachments {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-top: 22px;
+
+}
+
+
+.announcement-image {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 760px;
+
+    max-height: 500px;
+
+    object-fit: contain;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 10px;
+
+    background: #080b10;
+
+}
+
+
+.announcement-image:hover {
+
+    border-color:
+        rgba(229, 138, 43, 0.35);
+
+}
+
+
+.announcement-thumbnail {
+
+    display: block;
+
+    width: 90px;
+
+    height: 90px;
+
+    margin-top: 15px;
+
+    border-radius: 8px;
+
+    object-fit: cover;
+
+    background: #080b10;
+
+}
+
+
+.attachment-file {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: fit-content;
+
+    padding: 11px 14px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 8px;
+
+    color: #b7c0cc;
+
+    background:
+        rgba(255, 255, 255, 0.03);
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+
+}
+
+
+.attachment-file:hover {
+
+    border-color:
+        rgba(229, 138, 43, 0.35);
+
+    color: #e58a2b;
+
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.announcement-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 15px 24px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.06);
+
+    color: #687382;
+
+    font-size: 12px;
+
+}
+
+
+.announcement-discord-link {
+
+    color: #e58a2b;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+
+}
+
+
+.announcement-discord-link:hover {
+
+    color: #ffffff;
+
+}
+
+
+/* ========================================
+   ALL CAUGHT UP
+======================================== */
+
+.all-caught-up {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 45px;
+
+    padding: 25px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.07);
+
+    border-radius: 14px;
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    text-align: left;
+
+}
+
+
+.caught-up-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background:
+        rgba(46, 204, 113, 0.12);
+
+    color: #2ecc71;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+}
+
+
+.all-caught-up h3 {
+
+    margin: 0 0 4px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+}
+
+
+.all-caught-up p {
+
+    margin: 0;
+
+    color: #737e8d;
+
+    font-size: 13px;
+
+}
+
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.no-announcements-card {
+
+    max-width: 650px;
+
+    margin: 20px auto 0;
+
+    padding: 65px 35px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(21, 27, 36, 0.98),
+            rgba(12, 16, 22, 0.98)
+        );
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.25);
+
+}
+
+
+.announcement-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(229, 138, 43, 0.1);
+
+    font-size: 28px;
+
+}
+
+
+.announcement-tag {
+
+    margin: 0 0 8px;
+
+    color: #e58a2b;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+.no-announcements-card h2 {
+
+    margin: 0 0 15px;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+}
+
+
+.announcement-description {
+
+    max-width: 500px;
+
+    margin: 0 auto 25px;
+
+    color: #858f9d;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.announcements-hero {
+
+    min-height: 440px;
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .announcements-page {
+
+        padding: 60px 0 80px;
+
+    }
+
+
+    .announcements-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 30px;
+
+    }
+
+
+    .announcements-header h2 {
+
+        font-size: 27px;
+
+    }
+
+
+    .announcement-top {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 18px;
+
+    }
+
+
+    .announcement-badge {
+
+        align-self: flex-start;
+
+    }
+
+
+    .announcement-content {
+
+        padding: 22px 18px 25px;
+
+    }
+
+
+    .announcement-content h2 {
+
+        font-size: 22px;
+
+    }
+
+
+    .announcement-text {
+
+        font-size: 14px;
+
+    }
+
+
+    .announcement-footer {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 15px 18px;
+
+    }
+
+
+    .announcement-image {
+
+        max-height: 350px;
+
+    }
+
+
+    .no-announcements-card {
+
+        padding: 45px 22px;
+
+    }
+
+
+    .no-announcements-card h2 {
+
+        font-size: 25px;
+
+    }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+    .announcements-page {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+    .announcement-count {
+
+        font-size: 12px;
+
+    }
+
+
+    .announcement-content h2 {
+
+        font-size: 20px;
+
+    }
+
+
+    .announcement-author {
+
+        width: 100%;
+
+    }
+
+
+    .announcement-avatar {
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+}
